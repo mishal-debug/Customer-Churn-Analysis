@@ -1,7 +1,7 @@
 # Customer Churn Analysis
 
-**APTURA TECH SOLUTIONS — 1-Month Internship Program (Batch 02)**
-**Week 02 Task — Data Science — Task 01: Customer Churn Analysis**
+**APTURA TECH SOLUTIONS 1-Month Internship Program (Batch 02)**
+**Week 02 Task Data Science Task 01: Customer Churn Analysis**
 
 ---
 
@@ -10,7 +10,7 @@
 This project applies advanced data preprocessing, exploratory data analysis, and
 machine learning techniques to solve a real-world **customer churn prediction**
 problem for a telecommunications company. It follows a complete, professional
-data-science workflow — from raw data to a deployable model comparison — including:
+data-science workflow from raw data to a deployable model comparison including:
 
 - Data Cleaning & Missing Value Handling
 - Outlier Detection (IQR method)
@@ -25,7 +25,7 @@ data-science workflow — from raw data to a deployable model comparison — inc
 
 ## 📊 Dataset
 
-**IBM Telco Customer Churn** — a real-world, publicly available dataset describing a
+**IBM Telco Customer Churn** a real-world, publicly available dataset describing a
 fictional telecom company's residential customers.
 
 | | |
@@ -116,7 +116,7 @@ NumPy, Matplotlib, Seaborn, Missingno, Scikit-Learn, XGBoost, SHAP, Joblib, Jupy
 | Random Forest | 0.806 | 0.674 | 0.519 | 0.586 | 0.841 |
 | XGBoost | 0.801 | 0.653 | 0.529 | 0.585 | 0.835 |
 
-**Best model (by F1 Score): Logistic Regression** — though all three models perform
+**Best model (by F1 Score): Logistic Regression** though all three models perform
 within a close range; see the report's Discussion section (Section 10) for the full
 reasoning on model selection trade-offs (interpretability vs. ranking quality).
 
@@ -144,4 +144,4 @@ handling a 70%-missing-value scenario are documented in
 [`Report/Customer_Churn_Analysis_Report.pdf`](Report/Customer_Churn_Analysis_Report.pdf).
 
 ---
-*Submitted as part of the Aptura Tech Solutions 1-Month Internship Program, Batch 02 — Week 02 Task.*
+Author: Mishal Sadiq
